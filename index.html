@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Quote Machine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-wrapper">
+    <div id="quote-box" class="quote-box">
+      <div class="quote-content">
+        <i class="fa-solid fa-quote-left quote-icon" aria-hidden="true"></i>
+        <p id="text" class="quote-text"></p>
+      </div>
+      <div class="quote-author">
+        <span id="author"></span>
+      </div>
+      <div class="buttons">
+        <a
+          id="tweet-quote"
+          class="button tweet-btn"
+          title="Tweet this quote!"
+          target="_blank"
+          rel="noopener noreferrer"
+          href="https://twitter.com/intent/tweet"
+        >
+          <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+          <span>Tweet</span>
+        </a>
+        <button id="new-quote" class="button new-quote-btn" type="button">
+          New Quote
+        </button>
+      </div>
+    </div>
+    <footer class="footer">
+      Built for freeCodeCamp Front End Development Libraries
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js"></script>
+</body>
+</html>
